@@ -4,8 +4,8 @@ MIMIC, IRT likelihood-ratio and Rasch-tree tests for binary items: a report, wit
 results behind every number in it.
 
 [Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.1 ·
-November 2026 · Report (PsyArXiv preprint):
-[10.31234/osf.io/57m9y_v1](https://doi.org/10.31234/osf.io/57m9y_v1) · Code (Zenodo, version
+November 2026 · Report (PsyArXiv preprint, latest version):
+[10.31234/osf.io/57m9y](https://doi.org/10.31234/osf.io/57m9y) · Code (Zenodo, version
 1.0.0): [10.5281/zenodo.24447165](https://doi.org/10.5281/zenodo.24447165)
 
 - **Report:** [`report/report.pdf`](report/report.pdf) (source [`report/report.md`](report/report.md))
@@ -214,7 +214,7 @@ Later versions are listed on the Zenodo record. Code: https://github.com/wangqiu
 To cite the report, cite the preprint:
 
 Wang, Q. (2026). *A wider window, the same wall: Two decades of item-level DIF tests for binary items*
-[Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/57m9y_v1
+[Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/57m9y
 
 Citation metadata: [`CITATION.cff`](CITATION.cff).
 

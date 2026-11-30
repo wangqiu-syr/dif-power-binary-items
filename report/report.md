@@ -1,6 +1,6 @@
 # A wider window, the same wall: Two decades of item-level DIF tests for binary items
 
-[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.1 · November 2026 · Preprint DOI: [https://doi.org/10.31234/osf.io/57m9y_v1](https://doi.org/10.31234/osf.io/57m9y_v1) (PsyArXiv)
+[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.1 · November 2026 · Preprint DOI: [https://doi.org/10.31234/osf.io/57m9y](https://doi.org/10.31234/osf.io/57m9y) (PsyArXiv)
 
 Text and figures: CC BY 4.0. Code: MIT. Code, results and how to reproduce every simulation result: https://github.com/wangqiu-syr/dif-power-binary-items
 

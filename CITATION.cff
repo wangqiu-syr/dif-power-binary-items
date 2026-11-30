@@ -11,8 +11,11 @@ identifiers:
     value: 10.5281/zenodo.24447165
     description: "Zenodo archive of version 1.0.0"
   - type: doi
+    value: "10.31234/osf.io/57m9y"
+    description: "PsyArXiv preprint of the report (latest version)"
+  - type: doi
     value: "10.31234/osf.io/57m9y_v1"
-    description: "PsyArXiv preprint of the report"
+    description: "PsyArXiv preprint of the report, version 1"
 abstract: >-
   A report, with code and results, on the power of item-level differential item functioning (DIF)
   tests for binary items in small samples. Simulation 1 (10 Rasch items, 50 examinees per group,
