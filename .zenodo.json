@@ -20,6 +20,14 @@
     "simulation study",
     "small samples"
   ],
+  "related_identifiers": [
+    {
+      "identifier": "10.31234/osf.io/57m9y_v1",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ],
   "license": "MIT",
   "language": "eng",
   "notes": "Report, supplement, figures and documentation are licensed CC BY 4.0 (LICENSE-report); code is licensed MIT (LICENSE)."
