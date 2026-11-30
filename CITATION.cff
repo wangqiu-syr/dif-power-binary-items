@@ -6,7 +6,11 @@ version: 1.0.1
 date-released: 2026-11-22
 license: MIT
 repository-code: "https://github.com/wangqiu-syr/dif-power-binary-items"
+doi: 10.5281/zenodo.24447164
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24447164
+    description: "Zenodo, all versions (resolves to the newest)"
   - type: doi
     value: 10.5281/zenodo.24447165
     description: "Zenodo archive of version 1.0.0"

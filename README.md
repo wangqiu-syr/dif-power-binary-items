@@ -5,8 +5,8 @@ results behind every number in it.
 
 [Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.1 ·
 November 2026 · Report (PsyArXiv preprint, latest version):
-[10.31234/osf.io/57m9y](https://doi.org/10.31234/osf.io/57m9y) · Code (Zenodo, version
-1.0.0): [10.5281/zenodo.24447165](https://doi.org/10.5281/zenodo.24447165)
+[10.31234/osf.io/57m9y](https://doi.org/10.31234/osf.io/57m9y) · Code (Zenodo, all
+versions): [10.5281/zenodo.24447164](https://doi.org/10.5281/zenodo.24447164)
 
 - **Report:** [`report/report.pdf`](report/report.pdf) (source [`report/report.md`](report/report.md))
 - **Supplement A3**, the retrospective ADEMP-PreReg form (Siepe et al., 2024) for Simulation 2:
@@ -207,9 +207,10 @@ line). Set `CHROME=/path/to/chrome` if Chromium is not found.
 ## How to cite
 
 Wang, Q. (2026). *A wider window, the same wall: Two decades of item-level DIF tests for binary items*
-(Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24447165
+[Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24447164
 
-Later versions are listed on the Zenodo record. Code: https://github.com/wangqiu-syr/dif-power-binary-items
+This DOI always points to the newest version. To cite the exact code of version 1.0.0, use
+https://doi.org/10.5281/zenodo.24447165. Code: https://github.com/wangqiu-syr/dif-power-binary-items
 
 To cite the report, cite the preprint:
 
